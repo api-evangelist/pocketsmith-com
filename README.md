@@ -64,5 +64,156 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PocketSmith is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://pocketsmith.com/
+PocketSmith provides personal finance and budgeting software that helps users forecast their financial future, track spending, manage budgets, and visualize cash flow. Over 408,000 customers use the platform to connect bank accounts, generate forecasts up to 60 years ahead, and create custom dashboards. The service emphasizes security with encryption and two‑factor authentication, and offers multi‑currency support and AI‑driven insights.
+
+**Areas:** Company · Personal Finance · Budgeting · Forecasting · Multi-Currency · AI
+
+## PocketSmith on APIs.io
+
+Everything profiled for PocketSmith is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pocketsmith-com/](https://apis.io/providers/pocketsmith-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [PocketSmith Accounts API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-accounts-api/) — The Accounts API from PocketSmith, for accounts.
+- [PocketSmith Attachments API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-attachments-api/) — The Attachments API from PocketSmith, for attachments.
+- [PocketSmith Budgeting API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-budgeting-api/) — The Budgeting API from PocketSmith, for budgeting.
+- [PocketSmith Categories API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-categories-api/) — The Categories API from PocketSmith, for categories.
+- [PocketSmith Category Rules API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-category-rules-api/) — The Category Rules API from PocketSmith, for category rules.
+- [PocketSmith Currencies API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-currencies-api/) — The Currencies API from PocketSmith, for currencies.
+- [PocketSmith Events API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-events-api/) — The Events API from PocketSmith, for events.
+- [PocketSmith Institutions API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-institutions-api/) — The Institutions API from PocketSmith, for institutions.
+- [PocketSmith Labels API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-labels-api/) — The Labels API from PocketSmith, for labels.
+- [PocketSmith Saved Searches API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-saved-searches-api/) — The Saved Searches API from PocketSmith, for saved searches.
+- [PocketSmith Transaction Accounts API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-transaction-accounts-api/) — The Transaction Accounts API from PocketSmith, for transaction accounts.
+- [PocketSmith Transactions API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-transactions-api/) — The Transactions API from PocketSmith, for transactions.
+- [PocketSmith Users API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-users-api/) — The Users API from PocketSmith, for users.
+- [PocketSmith Timezones API](https://apis.io/apis/pocketsmith-com/pocketsmith-com-timezones-api/) — The Timezones API from PocketSmith, for timezones.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [PocketSmith Agentic Access](https://apis.io/agentic-access/pocketsmith-com/pocketsmith-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/pocketsmith-com/pocketsmith-com-account/)
+- [Attachment](https://apis.io/schemas/pocketsmith-com/pocketsmith-com-attachment/)
+- [Category](https://apis.io/schemas/pocketsmith-com/pocketsmith-com-category/)
+- [Transaction](https://apis.io/schemas/pocketsmith-com/pocketsmith-com-transaction/)
+- [TransactionAccount](https://apis.io/schemas/pocketsmith-com/pocketsmith-com-transaction-account/)
+- [User](https://apis.io/schemas/pocketsmith-com/pocketsmith-com-user/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pocketsmith Com Context](https://apis.io/jsonld/pocketsmith-com/pocketsmith-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PocketSmith API Rules](https://apis.io/rules/pocketsmith-com/pocketsmith-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PocketSmith Authentication](https://apis.io/security/pocketsmith-com/pocketsmith-com-authentication/)
+- [PocketSmith Domain Security](https://apis.io/security/pocketsmith-com/pocketsmith-com-domain-security/)
+- [PocketSmith Vulnerability Disclosure](https://apis.io/security/pocketsmith-com/pocketsmith-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [PocketSmith Scopes](https://apis.io/scopes/pocketsmith-com/pocketsmith-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PocketSmith Plans Pricing](https://apis.io/plans/pocketsmith-com/pocketsmith-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://pocketsmith.com/)
+- [Documentation](https://developers.pocketsmith.com/)
+- [API reference](https://developers.pocketsmith.com/reference/get_me-1)
+- [Pricing](https://my.pocketsmith.com/plans)
+- [Changelog](https://developers.pocketsmith.com/changelog)
+- [Blog](https://www.pocketsmith.com/blog/)
+- [Security](https://www.pocketsmith.com/security/)
+- [Terms of service](https://www.pocketsmith.com/legal/terms-of-service/)
+- [Privacy policy](https://www.pocketsmith.com/legal/privacy-policy/)
+- [GitHub](https://github.com/pocketsmith)
+- [Status](https://status.pocketsmith.com/)
+
+## API Evangelist rating
+
+**Kin Score 59.7** — strong · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 66.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 37.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pocketsmith-com/](https://apis.io/providers/pocketsmith-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PocketSmith: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pocketsmith-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
